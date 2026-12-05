@@ -51,6 +51,28 @@ To browse the API documentation, click [here](https://nicks.guru/commons/commons
 This software adheres to the BDD (Behavior-Driven Development) approach. See module usage examples in Cucumber
 test [scenarios](src/test/resources/cucumber/) and [steps](src/test/java/guru/nicks/cucumber/).
 
+### Usage Examples
+
+Copy-paste-ready boilerplate for the classes of this module, one page per class (docs mirror the package structure).
+
+#### `guru.nicks.commons.config` — auto-configuration
+
+| Class | Purpose |
+|---|---|
+| [CommonsFreemarkerAutoConfiguration](docs/guru/nicks/commons/config/CommonsFreemarkerAutoConfiguration.md) | Registers the `FreemarkerTemplateService` bean on top of Spring Boot's Freemarker support |
+
+#### `guru.nicks.commons.impl` — implementations
+
+| Class | Purpose |
+|---|---|
+| [FreemarkerTemplateServiceImpl](docs/guru/nicks/commons/impl/FreemarkerTemplateServiceImpl.md) | Renders Freemarker templates via `freemarker.template.Configuration` |
+
+#### `guru.nicks.commons.service` — service interfaces
+
+| Class | Purpose |
+|---|---|
+| [FreemarkerTemplateService](docs/guru/nicks/commons/service/FreemarkerTemplateService.md) | Renders a Freemarker template with a context map into a string |
+
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
